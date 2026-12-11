@@ -61,7 +61,7 @@ cc_binary_host {
 genrule {
     name: "flex_skel.c",
     // This is lightly modified from Makefile.am
-    cmd: "/bin/bash $(location mkskel.sh) `dirname $(location flex.skl)` $(location m4) 2.6.4 >$(out)",
+    cmd: "bash $(location mkskel.sh) `dirname $(location flex.skl)` $(location m4) 2.6.4 >$(out)",
     tool_files: [
         "mkskel.sh",
     ],
